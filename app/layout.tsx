@@ -3,8 +3,8 @@ import type { Metadata } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "MXTM Crypto Platform",
-  description: "A secure crypto investment platform for modern investors",
+  title: "MXTM FINANCEs",
+  description: "A secure crypto and stock investment platform for modern investors",
     generator: 'v0.app'
 }
 
