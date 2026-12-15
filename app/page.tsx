@@ -54,7 +54,7 @@ export default function HomePage() {
           className="text-xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed"
           style={{ animationDelay: "0.2s" }}
         >
-          Join thousands of investors who trust MXTM for cryptocurrency and forex trading. Start your investment journey
+          Join thousands of investors who trust MXTM for cryptocurrency and stock trading. Start your investment journey
           with our secure and profitable platform.
         </p>
         <div className="flex gap-4 justify-center flex-wrap" style={{ animationDelay: "0.4s" }}>
@@ -226,7 +226,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
-              <p className="text-gray-400">© 2024 MXTM CRYPTO PLATFORM. All rights reserved.</p>
+              <p className="text-gray-400">© 2024 MXTM FINANCES. All rights reserved.</p>
             </div>
             <div className="flex gap-4 flex-wrap">
               <Link href="/terms" className="text-gray-400 hover:text-[#f9a826] transition-colors duration-300">
