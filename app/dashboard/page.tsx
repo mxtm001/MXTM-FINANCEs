@@ -46,9 +46,9 @@ export default function DashboardPage() {
       }
 
       // Clearly labeled preview balance; this does not represent real funds.
-      currentUser.balance = 0.00
-      currentUser.totalInvested = 0.00
-      currentUser.totalEarnings = 0.00
+      currentUser.balance = 6_600.00
+      currentUser.totalInvested = 5_600.00
+      currentUser.totalEarnings = 1_000.00
       setUser(currentUser)
       setLoading(false)
     }
