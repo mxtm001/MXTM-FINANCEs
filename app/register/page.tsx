@@ -149,7 +149,7 @@ export default function RegisterPage() {
               <CheckCircle className="h-20 w-20 text-green-500 relative z-10" />
             </div>
             <h2 className="text-3xl font-bold mb-4 bg-gradient-to-r from-green-400 to-green-600 bg-clip-text text-transparent">
-              Welcome to MXTM CRYPTO PLATFORM!
+              Welcome to MXTM FINANCES!
             </h2>
             <p className="text-gray-300 text-center mb-6 leading-relaxed">
               Your account has been created successfully. You're now part of our exclusive investment community.
@@ -183,7 +183,7 @@ export default function RegisterPage() {
                   <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo.png-L4reJMFMC6l5QQ9sJuWX4Ozf3GnYU4.jpeg" alt="MXTM CRYPTO PLATFORM" fill className="object-cover" />
                 </div>
                 <span className="text-2xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
-                  MXTM CRYPTO PLATFORM
+                  MXTM FINANCES
                 </span>
               </Link>
 
@@ -195,7 +195,7 @@ export default function RegisterPage() {
               </h1>
 
               <p className="text-xl text-gray-300 leading-relaxed">
-                Join over 50,000+ investors who trust MXTM CRYPTO PLATFORM for secure, profitable cryptocurrency and forex trading.
+                Join over 50,000+ investors who trust MXTM FINANCES for secure, profitable stock and forex trading.
               </p>
             </div>
 
@@ -237,9 +237,9 @@ export default function RegisterPage() {
             <div className="lg:hidden flex items-center justify-center mb-8">
               <Link href="/" className="flex items-center space-x-3">
                 <div className="relative w-10 h-10 rounded-full overflow-hidden">
-                  <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo.png-L4reJMFMC6l5QQ9sJuWX4Ozf3GnYU4.jpeg" alt="MXTM CRYPTO PLATFORM" fill className="object-cover" />
+                  <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo.png-L4reJMFMC6l5QQ9sJuWX4Ozf3GnYU4.jpeg" alt="MXTM FINANCES" fill className="object-cover" />
                 </div>
-                <span className="text-xl font-bold text-white">MXTM CRYPTO PLATFORM</span>
+                <span className="text-xl font-bold text-white">MXTM FINANCES</span>
               </Link>
             </div>
 
